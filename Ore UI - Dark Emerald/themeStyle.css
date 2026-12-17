@@ -922,14 +922,8 @@ QProgressBar::chunk {
     padding: 4px 0px;
 }
 
-QTreeView::indicator,
-QTableView::indicator {
-    width: 14px;
-    height: 14px;
-    margin-top: 0px;
-    margin-bottom: 0px;
-    margin-left: 0px;
-    margin-right: 0px;
+#treeView QHeaderView {
+    qproperty-minimumSectionSize: 28;
 }
 
 #nameLabel QTextEdit {
