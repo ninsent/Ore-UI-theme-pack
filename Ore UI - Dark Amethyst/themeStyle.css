@@ -924,7 +924,7 @@ QProgressBar::chunk {
 }
 
 #treeView QHeaderView {
-    qproperty-minimumSectionSize: 28;
+    qproperty-minimumSectionSize: 32;
 }
 
 #nameLabel QTextEdit {
